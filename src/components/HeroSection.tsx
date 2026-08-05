@@ -49,21 +49,21 @@ const HeroSection = () => {
           isVisible ? "animate-fade-in" : "opacity-0"
         }`}
       >
-        <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6">
+        <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-black tracking-tighter mb-4 drop-shadow-xl">
           <span className="gradient-text">Swaran</span>
         </h1>
 
-        <p className="font-sans text-lg md:text-2xl text-muted-foreground mb-4">
+        <p className="font-sans text-sm md:text-base lg:text-lg text-transparent bg-clip-text bg-gradient-to-r from-gray-200 to-gray-400 font-bold tracking-widest uppercase mb-6">
           3rd‑Year CSE (Data Science) Student & Aspiring Software Developer
         </p>
 
-        <p className="font-sans text-base md:text-xl text-cyber-light mb-12 max-w-2xl mx-auto leading-relaxed">
+        <p className="font-sans text-sm md:text-base lg:text-lg text-cyber-light font-light tracking-wide max-w-2xl mx-auto leading-relaxed mb-10 opacity-90">
           I build full‑stack, data‑driven applications using React, Node.js, Python, and cloud
           services, focusing on scalable systems, clean REST APIs, and practical AI integration.
         </p>
 
-        <div className="flex gap-4 md:gap-6 justify-center flex-col sm:flex-row flex-wrap">
-          <Button variant="hero" size="lg" onClick={scrollToProjects} className="hover-glow w-full sm:w-auto">
+        <div className="flex gap-4 md:gap-6 justify-center flex-col sm:flex-row flex-wrap mt-2">
+          <Button variant="hero" size="lg" onClick={scrollToProjects} className="hover-glow w-full sm:w-auto font-semibold tracking-wide">
             View My Work
           </Button>
           <a
@@ -72,7 +72,7 @@ const HeroSection = () => {
             aria-label="Download Swaran's CV"
             className="w-full sm:w-auto"
           >
-            {/* <Button variant="outline-glow" size="lg" className="hover-glow w-full sm:w-auto">
+            {/* <Button variant="outline-glow" size="lg" className="hover-glow w-full sm:w-auto font-semibold tracking-wide">
               Download CV
             </Button> */}
           </a>
