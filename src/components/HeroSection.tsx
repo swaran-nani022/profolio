@@ -54,7 +54,7 @@ const HeroSection = () => {
         </h1>
 
         <p className="font-sans text-sm md:text-base lg:text-lg text-transparent bg-clip-text bg-gradient-to-r from-gray-200 to-gray-400 font-bold tracking-widest uppercase mb-6">
-          3rd‑Year CSE (Data Science) Student & Aspiring Software Developer
+          Final‑Year CSE (Data Science) Student & Aspiring Software Engineer
         </p>
 
         <p className="font-sans text-sm md:text-base lg:text-lg text-cyber-light font-light tracking-wide max-w-2xl mx-auto leading-relaxed mb-10 opacity-90">
