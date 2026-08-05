@@ -26,7 +26,7 @@ const HeroSection = () => {
       />
 
       {/* Animated particles overlay */}
-      <div className="absolute inset-0 pointer-events-none">
+      <div className="absolute inset-0 pointer-events-none hidden sm:block">
         <div className="absolute top-20 left-20 w-4 h-4 bg-cyber-cyan rounded-full animate-float opacity-60" />
         <div
           className="absolute top-40 right-32 w-3 h-3 bg-cyber-blue rounded-full animate-float opacity-80"
@@ -62,25 +62,26 @@ const HeroSection = () => {
           services, focusing on scalable systems, clean REST APIs, and practical AI integration.
         </p>
 
-        <div className="flex gap-6 justify-center flex-wrap">
-          <Button variant="hero" size="lg" onClick={scrollToProjects} className="hover-glow">
+        <div className="flex gap-4 md:gap-6 justify-center flex-col sm:flex-row flex-wrap">
+          <Button variant="hero" size="lg" onClick={scrollToProjects} className="hover-glow w-full sm:w-auto">
             View My Work
           </Button>
           <a
             href="https://raw.githubusercontent.com/swaran-nani022/resume/main/swaranresume.pdf"
             download={"swaranresume.pdf"}
             aria-label="Download Swaran's CV"
+            className="w-full sm:w-auto"
           >
-            <Button variant="outline-glow" size="lg" className="hover-glow">
+            {/* <Button variant="outline-glow" size="lg" className="hover-glow w-full sm:w-auto">
               Download CV
-            </Button>
+            </Button> */}
           </a>
         </div>
 
-        {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-[48.5%] transform -translate-x-1/2 animate-bounce">
+        {/* Scroll indicator - Centered properly for all screens */}
+        {/* <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
           <ChevronDown className="w-8 h-8 text-cyber-cyan" />
-        </div>
+        </div> */}
       </div>
 
       {/* Gradient overlay */}

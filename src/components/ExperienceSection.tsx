@@ -53,7 +53,7 @@ const ExperienceSection = () => {
   ];
 
   return (
-    <section id="experience" className="py-20 px-4">
+    <section id="experience" className="py-20 px-4 overflow-hidden">
       <div className="max-w-6xl mx-auto">
         <div
           className={`transition-all duration-1000 ${
@@ -66,7 +66,7 @@ const ExperienceSection = () => {
 
           <div className="relative">
             {/* Timeline Line */}
-            <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-cyber transform md:-translate-x-0.5" />
+            <div className="absolute left-6 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-cyber transform md:-translate-x-0.5" />
 
             <div className="space-y-12">
               {experiences.map((exp, index) => (
@@ -78,15 +78,15 @@ const ExperienceSection = () => {
                   style={{ animationDelay: `${index * 0.3}s` }}
                 >
                   {/* Timeline Dot */}
-                  <div className="absolute left-4 md:left-1/2 w-4 h-4 bg-cyber-cyan rounded-full border-4 border-background transform -translate-x-2 md:-translate-x-2 glow-primary" />
+                  <div className="absolute left-6 md:left-1/2 w-4 h-4 bg-cyber-cyan rounded-full border-4 border-background transform -translate-x-2 md:-translate-x-2 glow-primary mt-6 md:mt-0" />
 
                   {/* Content Card */}
                   <div
-                    className={`flex-1 ml-12 md:ml-0 ${
+                    className={`flex-1 ml-14 md:ml-0 ${
                       index % 2 === 0 ? "md:pr-12" : "md:pl-12"
                     }`}
                   >
-                    <div className="glass-card p-6 tech-border hover-glow transition-all duration-500 hover:scale-[1.02]">
+                    <div className="glass-card p-5 md:p-6 tech-border hover-glow transition-all duration-500 hover:scale-[1.02]">
                       {/* Header */}
                       <div className="mb-4">
                         <h3 className="text-xl font-bold text-cyber-cyan mb-1">{exp.role}</h3>
@@ -94,7 +94,7 @@ const ExperienceSection = () => {
                           {exp.company}
                         </h4>
 
-                        <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
+                        <div className="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-4 text-sm text-muted-foreground">
                           <div className="flex items-center gap-1">
                             <CalendarDays className="w-4 h-4" />
                             <span>{exp.period}</span>
@@ -107,7 +107,7 @@ const ExperienceSection = () => {
                       </div>
 
                       {/* Description */}
-                      <p className="text-muted-foreground mb-4 leading-relaxed">
+                      <p className="text-sm md:text-base text-muted-foreground mb-4 leading-relaxed">
                         {exp.description}
                       </p>
 

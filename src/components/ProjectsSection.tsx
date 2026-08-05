@@ -123,13 +123,13 @@ const ProjectsSection = () => {
                         alt={project.title}
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 lg:via-transparent to-transparent" />
 
                       {/* Hover Overlay */}
                       <div className="absolute inset-0 bg-gradient-cyber opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
 
-                      {/* Action Buttons */}
-                      <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                      {/* Action Buttons - Visible on mobile, hover on desktop */}
+                      <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-all duration-300">
                         <Button
                           variant="hero"
                           size="sm"
@@ -140,6 +140,7 @@ const ProjectsSection = () => {
                             href={project.liveUrl}
                             target="_blank"
                             rel="noopener noreferrer"
+                            onClick={(e) => project.liveUrl === "#" && e.preventDefault()}
                           >
                             <ExternalLink className="w-4 h-4 mr-2" />
                             Live Demo
@@ -148,13 +149,14 @@ const ProjectsSection = () => {
                         <Button
                           variant="outline-glow"
                           size="sm"
-                          className="backdrop-blur-md"
+                          className="backdrop-blur-md bg-black/50 hover:bg-black/80"
                           asChild
                         >
                           <a
                             href={project.githubUrl}
                             target="_blank"
                             rel="noopener noreferrer"
+                            onClick={(e) => project.githubUrl === "#" && e.preventDefault()}
                           >
                             <Github className="w-4 h-4 mr-2" />
                             Code
@@ -204,13 +206,13 @@ const ProjectsSection = () => {
                         alt={project.title}
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 lg:via-transparent to-transparent" />
 
                       {/* Hover Overlay */}
                       <div className="absolute inset-0 bg-gradient-cyber opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
 
-                      {/* Action Buttons */}
-                      <div className="absolute inset-0 flex items-center justify-center gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                      {/* Action Buttons - Visible on mobile, hover on desktop */}
+                      <div className="absolute inset-0 flex items-center justify-center gap-2 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-all duration-300">
                         <Button
                           variant="hero"
                           size="sm"
@@ -221,6 +223,7 @@ const ProjectsSection = () => {
                             href={project.liveUrl}
                             target="_blank"
                             rel="noopener noreferrer"
+                            onClick={(e) => project.liveUrl === "#" && e.preventDefault()}
                           >
                             <ExternalLink className="w-3 h-3" />
                           </a>
@@ -228,13 +231,14 @@ const ProjectsSection = () => {
                         <Button
                           variant="outline-glow"
                           size="sm"
-                          className="backdrop-blur-md text-xs px-3 py-1"
+                          className="backdrop-blur-md text-xs px-3 py-1 bg-black/50 hover:bg-black/80"
                           asChild
                         >
                           <a
                             href={project.githubUrl}
                             target="_blank"
                             rel="noopener noreferrer"
+                            onClick={(e) => project.githubUrl === "#" && e.preventDefault()}
                           >
                             <Github className="w-3 h-3" />
                           </a>
@@ -259,7 +263,7 @@ const ProjectsSection = () => {
                           </Badge>
                         ))}
                         {project.techStack.length > 3 && (
-                          <Badge variant="outline" className="text-xs">
+                          <Badge variant="outline" className="text-xs border-cyber-cyan text-cyber-light">
                             +{project.techStack.length - 3}
                           </Badge>
                         )}

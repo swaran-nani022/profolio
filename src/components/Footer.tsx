@@ -27,15 +27,15 @@ const Footer = () => {
   return (
     <footer className="bg-background border-t border-border/30">
       <div className="max-w-6xl mx-auto px-4 py-12">
-        <div className="grid md:grid-cols-3 gap-8 mb-8">
+        <div className="grid md:grid-cols-3 gap-8 mb-8 text-center md:text-left">
           {/* Brand */}
-          <div className="space-y-4">
+          <div className="space-y-4 flex flex-col items-center md:items-start">
             <h3 className="text-2xl font-bold gradient-text">Swaran.dev</h3>
-            <p className="text-muted-foreground">
+            <p className="text-muted-foreground text-sm md:text-base max-w-sm">
               Aspiring Software Developer and 3rd‑year CSE (Data Science) student, building
               full‑stack and AI‑powered applications.
             </p>
-            <div className="flex space-x-4">
+            <div className="flex justify-center md:justify-start space-x-4 w-full">
               {socialLinks.map((social) => (
                 <a
                   key={social.label}
@@ -59,7 +59,7 @@ const Footer = () => {
                 <li key={link.label}>
                   <button
                     onClick={() => scrollToSection(link.href)}
-                    className="text-muted-foreground hover:text-cyber-cyan transition-colors duration-300"
+                    className="text-muted-foreground hover:text-cyber-cyan transition-colors duration-300 text-sm md:text-base"
                   >
                     {link.label}
                   </button>
@@ -71,8 +71,8 @@ const Footer = () => {
           {/* Contact Info */}
           <div className="space-y-4">
             <h4 className="text-lg font-semibold text-cyber-light">Let's Connect</h4>
-            <div className="space-y-2">
-              <p className="text-muted-foreground">📧 swaran.nani022@gmail.com</p>
+            <div className="space-y-2 text-sm md:text-base">
+              <p className="text-muted-foreground break-words">📧 swaran.nani022@gmail.com</p>
               <p className="text-muted-foreground">📍 Hyderabad, Telangana, India</p>
               <p className="text-muted-foreground">
                 🌐 Open to software engineering internships and remote opportunities
@@ -83,7 +83,10 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-border/30">
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+          <div className="flex flex-col items-center justify-center space-y-4">
+            <p className="text-sm text-muted-foreground flex items-center gap-1">
+              Created by Swaran © {currentYear}
+            </p>
           </div>
         </div>
       </div>

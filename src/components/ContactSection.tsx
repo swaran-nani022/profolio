@@ -123,7 +123,7 @@ const ContactSection = () => {
 
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             {/* Contact Info */}
-            <div className="space-y-8">
+            <div className="space-y-8 text-center md:text-left">
               <div>
                 <h3 className="text-2xl font-heading font-bold text-cyber-cyan mb-4">
                   Let’s Build Something Impactful
@@ -138,7 +138,7 @@ const ContactSection = () => {
                 </p>
               </div>
 
-              <div>
+              <div className="flex flex-col items-center md:items-start">
                 <h4 className="text-lg font-semibold text-cyber-light mb-4">
                   Connect With Me
                 </h4>
@@ -158,7 +158,7 @@ const ContactSection = () => {
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="glass-card p-4 text-center">
                   <div className="text-2xl font-bold text-cyber-cyan">&lt;24h</div>
                   <div className="text-sm text-muted-foreground">Typical Response Time</div>
@@ -180,7 +180,7 @@ const ContactSection = () => {
             <div className="glass-card p-8 pointer-events-auto">
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
-                  <label className="block text-sm font-medium text-cyber-light mb-2">
+                  <label className="block text-sm font-medium text-cyber-light mb-2 text-left">
                     Name *
                   </label>
                   <input
@@ -193,7 +193,7 @@ const ContactSection = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-cyber-light mb-2">
+                  <label className="block text-sm font-medium text-cyber-light mb-2 text-left">
                     Email *
                   </label>
                   <input
@@ -206,7 +206,7 @@ const ContactSection = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-cyber-light mb-2">
+                  <label className="block text-sm font-medium text-cyber-light mb-2 text-left">
                     Message *
                   </label>
                   <textarea

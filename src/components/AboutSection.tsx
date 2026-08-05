@@ -42,11 +42,11 @@ const AboutSection = () => {
             About <span className="gradient-text">Me</span>
           </h2>
 
-          <div className="grid md:grid-cols-2 gap-12 items-center mb-20 ml-0">
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
             {/* Profile Image */}
-            <div className="flex justify-center md:justify-start">
-              <div className="relative ml-20">
-                <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-primary/30 hover-glow transition-all duration-500 hover:scale-105">
+            <div className="flex justify-center md:justify-start order-first md:order-none">
+              <div className="relative md:ml-10 lg:ml-20">
+                <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/30 hover-glow transition-all duration-500 hover:scale-105">
                   <img
                     src={profileImage}
                     alt="Profile"
@@ -58,23 +58,23 @@ const AboutSection = () => {
             </div>
 
             {/* About Text */}
-            <div className="space-y-6">
+            <div className="space-y-6 text-center md:text-left">
               <h3 className="text-2xl font-bold text-cyber-cyan">
                 CSE (Data Science) Student & Aspiring Software Developer
               </h3>
 
-              <p className="text-m">
-                I’m a 3rd‑year B.Tech CSE (Data Science) student with hands‑on experience in
-                backend and full‑stack development. I enjoy building real‑world, data‑driven
+              <p className="text-base md:text-lg">
+                I’m a Final‑year B.Tech CSE (Data Science) student with hands‑on experience in
+                AIML and full‑stack development. I enjoy building real‑world, data‑driven
                 applications that combine clean REST APIs, authentication, and modern UI.
               </p>
-              <p className="text-m">
+              <p className="text-base md:text-lg">
                 My work spans Python, Flask, Node.js, Express, React, and cloud tools like
                 Firebase and MongoDB Atlas. I’m interested in integrating data science and
                 Generative AI into scalable web applications to solve practical problems.
               </p>
 
-              <div className="flex gap-4 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
                 <div
                   className={`glass-card p-6 tech-border hover-glow transition-all duration-500 ${
                     isVisible ? "animate-fade-in" : "opacity-0"
@@ -106,7 +106,7 @@ const AboutSection = () => {
           </div>
 
           {/* Skills Grid */}
-          <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
             {skills.map((skill, index) => (
               <div
                 key={skill.name}
