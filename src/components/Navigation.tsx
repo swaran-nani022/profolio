@@ -72,7 +72,7 @@ const Navigation = () => {
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-      isScrolled ? "py-3 bg-black/40 backdrop-blur-lg border-b border-white/5" : "py-4 md:py-6 bg-transparent"
+      isScrolled ? "py-3 bg-black border-b border-white/5" : "py-4 md:py-6 bg-transparent"
     }`}>
       <div className="max-w-7xl mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
@@ -80,9 +80,9 @@ const Navigation = () => {
           {/* Brand Logo */}
           <button
             onClick={() => scrollToSection("#hero", 0)}
-            className="text-xl md:text-2xl font-bold tracking-tighter text-white hover:opacity-80 transition-opacity z-50"
+            className="text-xl md:text-2xl font-bold tracking-tighter text-white hover:opacity-80 transition-opacity z-50 flex items-center"
           >
-            SWARAN<span className="text-[#22d3ee]">.</span>
+            <img src="/favicon.ico" alt="Logo" className="w-6 h-6 object-contain" />
           </button>
 
           {/* Sliding Blue Glass Nav (Desktop) */}
